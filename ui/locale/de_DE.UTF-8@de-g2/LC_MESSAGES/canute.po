@@ -2,10 +2,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"Report-Msgid-Bugs-To: enquiries@bristolbraille.org\n"
 "POT-Creation-Date: 2025-09-19 15:34+0100\n"
-"PO-Revision-Date: 2025-09-19 15:34+0000\n"
-"Last-Translator: Ulf Beckmann <beckmann@flusoft.de>\n"
+"PO-Revision-Date: 2026-12-17 15:34+0000\n"
+"Last-Translator: Ed Rogers <ed.rogers@bristolbraille.org>\n"
 "Language-Team: German (Germany) (https://www.transifex.com/bristol-braille-technology/teams/87456/de_DE/)\n"
 "Language: de_DE\n"
 "MIME-Version: 1.0\n"
@@ -23,14 +23,14 @@ msgstr "⠝⠢⠙⠁⠍⠻⠊⠅⠖⠊⠱⠿⠀⠃⠗⠁⠊⠟⠑⠀⠁⠎⠠⠉
 msgid "Eurobraille"
 msgstr "⠣⠗⠕⠃⠗⠁⠊⠟⠑"
 
-# "Deutsch, UEB grade 2"
+# "Deutsch, Kurzschrift"
 #. TRANSLATORS: This is the title/label used for this language in the
 #. language menu. It should always appear in the language it denotes so
 #. that it remains readable to those who speak only that language.
 #. Addition of a Braille grade marker is appropriate, if possible.
 #: ui/i18n.py:58
 msgid "Language Name, Braille Grade"
-msgstr "⠙⠱⠂⠀⠥⠑⠃⠀⠛⠗⠁⠙⠑⠀⠼⠃"
+msgstr "⠙⠱⠂⠀⠅⠵⠱⠞"
 
 #: ui/manual.py:34
 msgid ""
@@ -82,7 +82,7 @@ msgstr ""
 "⠎⠀⠂⠅⠉⠀⠫⠉⠀⠍⠉⠳⠫⠞⠛⠀⠹⠀⠐⠙⠨⠉⠀⠗⠀⠙⠗⠩⠑⠨⠘⠉⠀⠞⠁⠾⠑\n"
 "⠡⠀⠗⠀⠇⠔⠅⠉⠀⠎⠬⠦⠀⠁⠅⠞⠊⠧⠬⠗⠉⠄⠀⠎⠀⠂⠅⠉⠀⠫⠀⠝⠣⠿⠀⠃⠥⠹⠀⠹\n"
 "⠐⠙⠨⠉⠀⠗⠀⠇⠔⠅⠉⠀⠌⠺⠁⠓⠇⠞⠁⠾⠑⠀⠝⠃⠀⠷⠀⠶⠃⠊⠃⠇⠊⠕⠞⠓⠑⠅\n"
-"⠍⠉⠳⠶⠀⠌⠺⠜⠓⠇⠉⠄"
+"⠍⠉⠳⠶⠀⠁⠥⠎⠺⠜⠓⠇⠉⠄"
 
 #: ui/book/view.py:10
 msgid "go to page"
@@ -90,19 +90,19 @@ msgstr "⠛⠶⠑⠀⠵⠗⠀⠎⠩⠦"
 
 #: ui/book/view.py:13
 msgid "insert bookmark at current page"
-msgstr "⠇⠿⠑⠵⠩⠹⠉⠀⠖⠀⠁⠅⠞⠥⠑⠟⠻⠀⠏⠕⠎⠊⠞⠚⠀⠫⠋⠳⠛⠉"
+msgstr "⠇⠿⠑⠵⠩⠹⠉⠀⠖⠀⠁⠅⠞⠥⠑⠟⠻⠀⠏⠕⠎⠊⠞⠊⠕⠝⠀⠫⠋⠳⠛⠉"
 
 #: ui/book/view.py:14
 msgid "choose from existing bookmarks"
-msgstr "⠇⠿⠑⠵⠩⠹⠉⠀⠌⠺⠜⠓⠇⠉"
+msgstr "⠇⠿⠑⠵⠩⠹⠉⠀⠁⠥⠎⠺⠜⠓⠇⠉"
 
 #: ui/book/view.py:16
 msgid "view system menu"
-msgstr "⠎⠠⠽⠾⠷⠍⠉⠳⠀⠌⠺⠜⠓⠇⠉"
+msgstr "⠎⠠⠽⠾⠷⠍⠉⠳⠀⠁⠥⠎⠺⠜⠓⠇⠉"
 
 #: ui/book/view.py:17
 msgid "view library menu"
-msgstr "⠃⠊⠃⠇⠊⠕⠞⠓⠑⠅⠎⠍⠉⠳⠀⠌⠺⠜⠓⠇⠉"
+msgstr "⠃⠊⠃⠇⠊⠕⠞⠓⠑⠅⠎ ⠍⠉⠳⠀⠁⠥⠎⠺⠜⠓⠇⠉"
 
 #: ui/bookmarks_menu/help.py:7
 msgid ""
@@ -141,15 +141,15 @@ msgid ""
 "the left of your chosen encoding. The encoding will be used to display BRF "
 "files.\n"
 msgstr ""
-"⠎⠀⠂⠅⠉⠀⠬⠀⠃⠗⠁⠊⠟⠑⠅⠕⠙⠬⠗⠥⠀⠹⠀⠐⠙⠨⠉⠀⠗\n"
-"⠵⠩⠇⠉⠡⠎⠺⠁⠓⠇⠞⠁⠾⠑⠀⠇⠔⠅⠎⠀⠝⠃⠀⠗⠀⠯⠺⠳⠝⠱⠞⠉⠀⠅⠕⠙⠬⠗⠥\n"
-"⠺⠜⠓⠇⠉⠄⠀⠬⠑⠀⠅⠕⠙⠬⠗⠥⠀⠺⠙⠀⠃⠀⠗⠀⠖⠵⠩⠯⠀⠧⠀⠃⠗⠋⠀⠙⠁⠞⠩⠉\n"
+"⠎⠀⠂⠅⠉⠀⠬⠀⠃⠗⠁⠊⠟⠑⠉⠕⠙⠬⠗⠥⠀⠹⠀⠐⠙⠨⠉⠀⠗\n"
+"⠵⠩⠇⠉⠡⠎⠺⠁⠓⠇⠞⠁⠾⠑⠀⠇⠔⠅⠎⠀⠝⠃⠀⠗⠀⠯⠺⠳⠝⠱⠞⠉⠀⠉⠕⠙⠬⠗⠥\n"
+"⠺⠜⠓⠇⠉⠄⠀⠬⠑⠀⠉⠕⠙⠬⠗⠥⠀⠺⠙⠀⠃⠀⠗⠀⠖⠵⠩⠯⠀⠧⠀⠃⠗⠋⠀⠙⠁⠞⠩⠉\n"
 "⠯⠝⠵⠞⠄"
 
 #. TRANSLATORS: A menu title, to which the encoding title is appended
 #: ui/encoding/view.py:41
 msgid "encoding:"
-msgstr "⠅⠕⠙⠬⠗⠲⠃⠛⠒"
+msgstr "⠉⠕⠙⠬⠗⠥⠒"
 
 #: ui/go_to_page/view.py:6
 msgid ""
@@ -192,9 +192,9 @@ msgid ""
 "code in the contextual help, menus and system text will then change to your "
 "selected language."
 msgstr ""
-"⠎⠀⠂⠅⠉⠀⠬⠀⠎⠠⠽⠾⠷⠎⠏⠑⠀⠕⠀⠑⠀⠃⠗⠁⠊⠟⠑⠅⠕⠙⠑⠀⠹⠀⠐⠙⠨⠉⠀⠗\n"
+"⠎⠀⠂⠅⠉⠀⠬⠀⠎⠠⠽⠾⠷⠎⠏⠑⠀⠕⠀⠑⠀⠃⠗⠁⠊⠟⠑⠉⠕⠙⠑⠀⠹⠀⠐⠙⠨⠉⠀⠗\n"
 "⠌⠺⠁⠓⠇⠞⠁⠾⠑⠀⠇⠔⠅⠎⠀⠝⠃⠀⠗⠀⠖⠵⠩⠯⠀⠋⠀⠬⠀⠎⠏⠑⠄⠀⠬\n"
-"⠎⠏⠑⠀⠃⠵⠺⠄⠀⠅⠕⠙⠑⠀⠔⠀⠑⠀⠍⠉⠳⠎⠂⠀⠎⠠⠽⠾⠷⠍⠽⠙⠥⠉⠀⠥\n"
+"⠎⠏⠑⠀⠃⠵⠺⠄⠀⠉⠕⠙⠑⠀⠔⠀⠑⠀⠍⠉⠳⠎⠂⠀⠎⠠⠽⠾⠷⠍⠽⠙⠥⠉⠀⠥\n"
 "⠓⠊⠇⠋⠑⠦⠠⠭⠦⠀⠺⠙⠀⠙⠖⠝⠀⠯⠐⠻⠞⠄"
 
 #. TRANSLATORS: A menu title, to which language title is appended
@@ -223,7 +223,7 @@ msgstr ""
 "⠫⠱⠒⠞⠉⠄⠀⠥⠍⠀⠕⠏⠞⠊⠍⠒⠑⠀⠻⠯⠃⠭⠎⠑⠀⠵⠀⠻⠵⠬⠇⠉⠂\n"
 "⠂⠎⠞⠉⠀⠎⠀⠊⠑⠀⠙⠁⠞⠩⠉⠀⠞⠀⠧⠬⠗⠵⠘⠀⠵⠑⠟⠉⠀⠏⠗⠕⠀⠵⠩⠇⠑\n"
 "⠥⠀⠝⠣⠝⠀⠵⠩⠇⠉⠀⠃⠇⠉⠱⠞⠀⠏⠗⠕⠀⠎⠩⠦⠀⠋⠢⠍⠁⠞⠬⠗⠉⠄⠀⠬\n"
-"⠝⠣⠑⠾⠑⠀⠧⠻⠎⠚⠀⠧⠀⠙⠥⠠⠭⠃⠥⠗⠠⠽⠀⠙⠃⠞⠀⠥⠀⠗⠀⠅⠕⠾⠉⠇⠕⠎⠑\n"
+"⠝⠣⠑⠾⠑⠀⠧⠻⠎⠊⠕⠝⠀⠧⠀⠙⠥⠠⠭⠃⠥⠗⠠⠽⠀⠙⠃⠞⠀⠥⠀⠗⠀⠅⠕⠾⠉⠇⠕⠎⠑\n"
 "⠕⠝⠇⠔⠑⠤⠗⠕⠃⠕⠤⠃⠗⠁⠊⠟⠑⠤⠙⠬⠝⠾⠀⠤⠋⠳⠛⠉⠀⠃⠙⠑⠀⠳⠀⠫⠑\n"
 "⠔⠦⠛⠗⠬⠗⠦⠀⠠⠉⠖⠥⠦⠀⠼⠉⠋⠚⠤⠂⠢⠫⠂⠽⠥⠀⠋⠀⠬⠀⠋⠢⠍⠁⠞⠬⠗⠥⠄"
 
@@ -233,7 +233,7 @@ msgstr "⠛⠶⠑⠀⠵⠗⠀⠃⠳⠹⠻⠇⠊⠾⠑"
 
 #: ui/library/view.py:74
 msgid "LIBRARY menu"
-msgstr "⠃⠊⠃⠇⠊⠕⠞⠓⠿⠀⠍⠉⠳"
+msgstr "⠃⠊⠃⠇⠊⠕⠞⠓⠑⠅⠎⠀⠍⠉⠳"
 
 #: ui/library/view.py:84
 msgid "back to directory list"
@@ -252,8 +252,8 @@ msgstr ""
 "⠙⠬⠎⠀⠾⠀⠙⠀⠎⠠⠽⠾⠷⠍⠉⠳⠄⠀⠳⠀⠙⠀⠎⠠⠽⠾⠷⠍⠉⠳⠀⠂⠅⠉⠀⠎\n"
 "⠎⠠⠽⠾⠷⠺⠞⠑⠀⠐⠻⠥⠉⠀⠖⠀⠑⠀⠫⠂⠽⠥⠉⠀⠂⠢⠝⠓⠉⠄\n"
 "\n"
-"⠎⠀⠂⠅⠉⠀⠬⠀⠎⠏⠑⠀⠕⠀⠑⠀⠃⠗⠁⠊⠟⠑⠅⠕⠙⠑⠀⠐⠻⠝⠂⠀⠔⠂⠷⠀⠎\n"
-"⠬⠀⠵⠩⠇⠉⠡⠎⠺⠁⠓⠇⠞⠁⠾⠑⠀⠇⠔⠅⠎⠀⠝⠃⠀⠦⠎⠏⠑⠀⠌⠺⠜⠓⠇⠉⠦\n"
+"⠎⠀⠂⠅⠉⠀⠬⠀⠎⠏⠑⠀⠕⠀⠑⠀⠃⠗⠁⠊⠟⠑⠉⠕⠙⠑⠀⠐⠻⠝⠂⠀⠔⠂⠷⠀⠎\n"
+"⠬⠀⠵⠩⠇⠉⠡⠎⠺⠁⠓⠇⠞⠁⠾⠑⠀⠇⠔⠅⠎⠀⠝⠃⠀⠦⠎⠏⠑⠀⠁⠥⠎⠺⠜⠓⠇⠉⠦\n"
 "⠐⠙⠨⠉⠄⠀⠃⠊⠞⠦⠀⠆⠰⠞⠉⠀⠎⠂⠀⠮⠀⠙⠙⠀⠝⠗⠀⠬⠀⠎⠠⠽⠾⠷⠎⠏⠑⠀⠕\n"
 "⠗⠀⠃⠗⠁⠊⠟⠑⠠⠉⠕⠙⠑⠀⠯⠐⠻⠞⠀⠺⠙⠂⠀⠝⠀⠚⠹⠀⠬⠀⠎⠏⠑⠀⠕⠀⠗\n"
 "⠠⠉⠕⠙⠑⠀⠧⠀⠙⠁⠞⠩⠉⠀⠔⠀⠗⠀⠃⠊⠃⠇⠊⠕⠞⠓⠑⠅⠄"
@@ -293,11 +293,11 @@ msgstr "⠌⠱⠒⠞⠉"
 
 #: ui/system_menu/view.py:19
 msgid "choose BRF encoding"
-msgstr "⠺⠜⠓⠇⠑⠀⠃⠗⠋⠀⠅⠕⠙⠬⠗⠲⠃⠛"
+msgstr "⠺⠜⠓⠇⠑⠀⠃⠗⠋⠀⠉⠕⠙⠬⠗⠥"
 
 #: ui/system_menu/view.py:20
 msgid "select language and code"
-msgstr "⠯⠺⠜⠓⠇⠦⠀⠎⠏⠑⠀⠥⠀⠅⠕⠙⠑"
+msgstr "⠯⠺⠜⠓⠇⠦⠀⠎⠏⠑⠀⠥⠀⠉⠕⠙⠑"
 
 #: ui/system_menu/view.py:21
 msgid "backup log to USB stick"
