@@ -145,7 +145,7 @@ encodings = [
              mapping=' A1B\'K2L@CIF/MSP"E3H9O6R^DJG>NTQ,*5<-U8V.%[$+X!&;:4\\0Z7(_?W]#Y)='),
     # see http://www.braille.ch/brlchr-e.htm
     Encoding(name='euro-braille', title=_('Eurobraille'),
-             mapping=' A,B.K;L"CIF\\MSP!E:H*O+R>DJG@NTQ\'1?2-U:V$3960X^&<5/8)Z=[_4W7#Y]%')
+             mapping=' A,B.K;L"CIF\\MSP!E:H*O+R>DJG@NTQ\'1?2-U(V$3960X^&<5/8)Z=[_4W7#Y]%')
 ]
 del _
 BUILTIN_ENCODINGS = OrderedDict([
